@@ -5,7 +5,7 @@
 
 ## Установка
 
-1. Установите в Arduino IDE пакет плат **esp32 by Espressif Systems**
+1. Установите в Arduino IDE https://github.com/arduino/arduino-ide пакет плат **esp32 by Espressif Systems**
    и библиотеку **NimBLE-Arduino**.
 2. Откройте скетч `.ino`, выберите свою плату ESP32 с поддержкой BLE
    и загрузите прошивку. Скетч ожидает кнопку BOOT на GPIO 0.
